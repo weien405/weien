@@ -1,0 +1,5 @@
+﻿vital_sign,vital_sign_cn,csv_column,mean,sd,n_observed_values,source_database,source_note
+heart_rate,心率,heart_rate_bpm,81.25278638755714,17.558819333129946,49811,MIMIC,来源于既往 MIMIC-IV 轨迹建模流程使用的固定标准化参数；本网页使用同一参数将新输入转换为 z-score 后计算 MSE。
+map,平均动脉压,map_mmhg,83.60757047598665,16.671988357530065,48600,MIMIC,来源于既往 MIMIC-IV 轨迹建模流程使用的固定标准化参数；本网页使用同一参数将新输入转换为 z-score 后计算 MSE。
+respiratory_rate,呼吸频率,respiratory_rate_bpm,19.227974071878734,5.09632306613672,49680,MIMIC,来源于既往 MIMIC-IV 轨迹建模流程使用的固定标准化参数；本网页使用同一参数将新输入转换为 z-score 后计算 MSE。
+temperature,体温,temperature_c,36.91158500047894,0.6924085849800751,17711,MIMIC,来源于既往 MIMIC-IV 轨迹建模流程使用的固定标准化参数；本网页使用同一参数将新输入转换为 z-score 后计算 MSE。
